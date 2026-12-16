@@ -1,0 +1,1258 @@
+[
+  {
+    "id": "sushi",
+    "title": "Sushi",
+    "kana": "寿司",
+    "eyebrow": "ROLLS & MAKI",
+    "number": "01",
+    "tone": false,
+    "dishes": [
+      {
+        "name": "Golden Sakura",
+        "price": "670 / 1,320",
+        "description": "Prawn tempura roll topped with torched salmon and spicy mayo, garnished with golden tempura flakes.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "The Forbidden Crab",
+        "price": "635 / 1,250",
+        "description": "Crab meat, cheese and seaweed, topped with cheese, kani and a generous amount of wasabi mayo.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Volcano Roll",
+        "price": "585 / 1,150",
+        "description": "Nori-wrapped prawn tempura topped with mixed cheese, salmon and crab stick sauce, finished with sriracha.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Yōkoso Spider Roll",
+        "price": "695 / 1,370",
+        "description": "Prawn and seaweed, topped with salmon, cheese and spicy mayo, garnished with tobiko.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Smoked Salmon Roll",
+        "price": "685 / 1,350",
+        "description": "Torched salmon with prawn tempura and rice, topped with tobiko and mayo.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Spicy Lava Roll",
+        "price": "550 / 1,080",
+        "description": "Chicken roll topped with chicken, mayo and Sichuan sauce, crowned with nori crisps.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Vegetable Egg Maki",
+        "price": "330 / 595",
+        "description": "Nori-wrapped vegetable and egg roll — a light option for sushi lovers.",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Crispy Prawn Roll",
+        "price": "525 / 1,030",
+        "description": "Cream cheese and deep-fried prawn, topped with mayo.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Crab Fusion Roll",
+        "price": "590",
+        "description": "Tamago, crab stick, cream cheese and avocado, topped with crab stick, white mayo and homemade caviar.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Kazari Maki Roll",
+        "price": "765",
+        "description": "Salmon, avocado, cream cheese, tamago, crab stick and rice in roasted nori, topped with white mayo and homemade caviar.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Hot Night Roll",
+        "price": "475 / 930",
+        "description": "Prawn, rice and roasted seaweed, topped with crispy chips and torched.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Ebi Tempura Roll",
+        "price": "475 / 930",
+        "description": "Rolled tempura shrimp coated in tempura powder — crispy and irresistible.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Crab Ebi Uramaki",
+        "price": "495 / 970",
+        "description": "Torched crab meat and prawn roll.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Alaska Roll",
+        "price": "520 / 1,020",
+        "description": "Deep-fried roll topped with sriracha, crispy chips and a torch-seared finish.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Creamy Chicken Roll",
+        "price": "485 / 950",
+        "description": "Sticky rice rolled with creamy chicken.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Spicy Salmon Roll",
+        "price": "695",
+        "description": "Crab stick and crunch with spicy sauce, topped with salmon, mayo and teriyaki sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Avocado Roll",
+        "price": "745",
+        "description": "Avocado, prawn tempura and cream cheese, topped with avocado, mayo and tobiko.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Gunkan-Maki Roll",
+        "price": "1,450",
+        "description": "Nori wrapped with rice, salmon and avocado in creamy sauce, topped with homemade caviar and tobiko.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Salmon Avocado Taco",
+        "price": "850",
+        "description": "Crispy nori around rice, topped with salmon, avocado, capsicum, onion and creamy white mayo.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Salmon Tataki",
+        "price": "1,190",
+        "description": "Pan-grilled salmon with teriyaki sauce and sesame seeds.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Salmon Sashimi",
+        "price": "895",
+        "description": "Fresh raw salmon, cucumber, pickled ginger and lettuce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Nigiri Assortment",
+        "price": "590",
+        "description": "Prawn, salmon and crab stick nigiri — 2 pcs each.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Sushi Moriawase",
+        "price": "1,450",
+        "description": "Golden Sakura, Spicy Lava Roll, The Forbidden Crab, Yōkoso Spider Roll, Volcano Roll, California Cheese Roll.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "platters",
+    "title": "Sushi Platters",
+    "kana": "舟盛り",
+    "eyebrow": "TO SHARE",
+    "number": "02",
+    "tone": true,
+    "dishes": [],
+    "sets": [
+      {
+        "name": "Sushi Voyage",
+        "price": "৳3,695",
+        "detail": "SIX ROLLS",
+        "eyebrow": "FUSION",
+        "contents": "Golden Sakura · The Forbidden Crab · Alaska Roll · Spicy Lava Roll · Yōkoso Spider Roll · Crispy Prawn Roll",
+        "pick": false,
+        "sharing": true
+      },
+      {
+        "name": "Sushi Boat",
+        "price": "৳2,590",
+        "detail": "SIX ROLLS",
+        "eyebrow": "ASSORTED",
+        "contents": "Red Dragon Roll · Spicy Lava Roll · Crab Ebi Uramaki · Alaska Roll · Hot Night Roll · Ebi Tempura Roll",
+        "pick": false,
+        "sharing": true
+      }
+    ]
+  },
+  {
+    "id": "dimsum",
+    "title": "Dim Sum",
+    "kana": "点心",
+    "eyebrow": "STEAMED & PAN-FRIED",
+    "number": "03",
+    "tone": false,
+    "dishes": [
+      {
+        "name": "Prawn Hargao",
+        "price": "520",
+        "description": "Steamed prawn dumplings with a touch of tapioca starch, topped with black sesame seeds.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Hainanese Chicken Dumpling",
+        "price": "425",
+        "description": "Hainanese-style chicken dumplings, finished with a sprinkle of spring onion for freshness.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Sichuan Wonton in Red Oil",
+        "price": "485",
+        "description": "Chicken wontons in a luscious prawn-infused red oil, rich and full of flavour.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Cheesy Chicken Dumpling",
+        "price": "445",
+        "description": "Chicken dumplings with a creamy, cheesy filling — savoury and indulgent.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Soy-Sesame Beef Dumpling",
+        "price": "495",
+        "description": "Beef dumplings in a house special wrapper with a sprinkle of sesame seeds.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Naga Siu Mai",
+        "price": "460",
+        "description": "Chicken siu mai infused with the chef’s special Naga sauce — our tribute to the North East.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 2
+      },
+      {
+        "name": "Chicken Prawn Siu Mai",
+        "price": "495",
+        "description": "Chicken and prawn filling, topped with vibrant red capsicum.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Lemongrass Chicken Siu Mai",
+        "price": "430",
+        "description": "Chicken siu mai with lemongrass leaves.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Chicken Basil Potsticker",
+        "price": "420",
+        "description": "Chicken and basil leaf, steamed and pan-fried to perfection.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Spicy Chicken Potsticker",
+        "price": "425",
+        "description": "Spicy chicken potsticker, steamed and pan-fried to perfection.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 1
+      },
+      {
+        "name": "Beef Potsticker",
+        "price": "495",
+        "description": "Steamed and pan-fried beef potstickers, adorned with fresh spring onion.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Vegetable Dumpling",
+        "price": "350",
+        "description": "Steamed mushroom, cabbage, cauliflower, tofu and minced carrot — a delight for vegetarians.",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Chicken XO Dumpling",
+        "price": "485",
+        "description": "Steamed chicken dumplings with XO sauce.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Spicy Chicken & Prawn Siu Mai",
+        "price": "485",
+        "description": "A combination of chicken and prawn filling.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Assorted Dim Sum 1",
+        "price": "540",
+        "description": "Prawn Hargao, Lemongrass Siu Mai, Spicy Chicken Potsticker — 2 pcs each.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Assorted Dim Sum 2",
+        "price": "540",
+        "description": "Dongbei Siu Mai, Hainanese Chicken Dumpling, Chicken Basil Potsticker — 2 pcs each.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Assorted Dim Sum 3",
+        "price": "560",
+        "description": "Prawn Hargao, Naga Siu Mai, Cheesy Chicken Dumpling, Spicy Chicken Potsticker, Hainanese Chicken Dumpling, Chicken Basil Potsticker.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "appetizers",
+    "title": "Appetizers",
+    "kana": "前菜",
+    "eyebrow": "TO BEGIN",
+    "number": "04",
+    "tone": true,
+    "dishes": [
+      {
+        "name": "Crispy Nori Chicken Tacos",
+        "price": "550",
+        "description": "Crispy nori around a bed of rice, topped with savoury chicken, capsicum, onion and a creamy mild spicy mayo.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Crab & Cream Cheese Rangoon",
+        "price": "890",
+        "description": "Golden-fried wonton shells filled with a silky blend of cream cheese and crab meat. A crowd favourite.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Salt & Pepper Calamari",
+        "price": "595",
+        "description": "Crispy deep-fried calamari topped with fried garlic and capsicum.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Korean Chicken",
+        "price": "535",
+        "description": "Crispy Korean fried wings with a delightful dipping sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Chicken Cheese Wonton",
+        "price": "425",
+        "description": "Crispy deep-fried pockets of crab and cream cheese.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Prawn Tempura",
+        "price": "795",
+        "description": "Prawn tempura served on a bed of spinach leaves.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Chicken Nanban",
+        "price": "530",
+        "description": "Boneless fried chicken with a special Nanban sauce.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Volcano Mussels",
+        "price": "795",
+        "description": "Mussels with torched house special sauce and tobiko.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Beef Cheung Fun",
+        "price": "785",
+        "description": "Steamed beef roll, topped with chili oil.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Dynamite Shrimp",
+        "price": "680",
+        "description": "Crispy prawn with the chef’s special spicy mayo sauce.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Salmon Avocado Cups",
+        "price": "660",
+        "description": "Crispy rice paper topped with avocado, salmon and mayo.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "soup",
+    "title": "Soup",
+    "kana": "汁物",
+    "eyebrow": "WARM BOWLS",
+    "number": "05",
+    "tone": false,
+    "dishes": [
+      {
+        "name": "Chicken Wonton Soup",
+        "price": "360",
+        "description": "A comforting bowl of chicken wontons in a warm, soothing broth.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Beef Noodle Soup",
+        "price": "410",
+        "description": "Tender beef, Thai noodles, sweet red chili and kang kong in a hearty broth.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Tom Yum Soup",
+        "price": "470",
+        "description": "Spicy and sour Thai soup with aromatic herbs, prawn and squid.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "salad",
+    "title": "Salad",
+    "kana": "サラダ",
+    "eyebrow": "FRESH & CRISP",
+    "number": "06",
+    "tone": true,
+    "dishes": [
+      {
+        "name": "Shanghai Chicken Salad",
+        "price": "570",
+        "description": "Chicken salad inspired by the vibrant flavours of Shanghai cuisine.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Chicken Cashewnut Salad",
+        "price": "590",
+        "description": "Tender chicken, crunchy cashews and peanut powder, tossed in a savoury dressing.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Crab Prawn Salad",
+        "price": "695",
+        "description": "Crab stick, crispy prawn, tempura flakes, capsicum and mayo.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "ramen",
+    "title": "Ramen",
+    "kana": "ラーメン",
+    "eyebrow": "SLOW BROTHS",
+    "number": "07",
+    "tone": false,
+    "dishes": [
+      {
+        "name": "Fiery Chicken Ramen",
+        "price": "595",
+        "description": "Roasted chicken, shiitake mushrooms and boiled egg in a truly spicy broth.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 2
+      },
+      {
+        "name": "Creamy Chicken Ramen",
+        "price": "675",
+        "description": "Velvety, rich chicken ramen with shiitake mushroom, tofu and boiled egg.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Seafood Ramen",
+        "price": "850",
+        "description": "Prawn, squid, shiitake mushroom and boiled egg in a truly spicy broth.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "noodles",
+    "title": "Noodles",
+    "kana": "麺",
+    "eyebrow": "WOK & BOWL",
+    "number": "08",
+    "tone": true,
+    "dishes": [
+      {
+        "name": "Khao Soi Gai",
+        "price": "680",
+        "description": "Thai curry noodles with chicken, egg and mushroom in a rich coconut broth, crowned with crispy noodles.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Spicy Sichuan Noodles",
+        "price": "495",
+        "description": "Chicken and stir-fried noodles in chili sauce, finished with white sesame seeds.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 2
+      },
+      {
+        "name": "Pad Thai",
+        "price": "575",
+        "description": "Rice noodles, prawn and octopus.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Yōkoso Noodles",
+        "price": "Chicken 470 · Beef 540",
+        "description": "",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "rice",
+    "title": "Rice",
+    "kana": "御飯",
+    "eyebrow": "FRIED RICE & BOWLS",
+    "number": "09",
+    "tone": false,
+    "dishes": [
+      {
+        "name": "Yōkoso Special Fried Rice",
+        "price": "580",
+        "description": "Stir-fried rice with chicken, prawn, egg, vegetables and green onions.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Yōkoso Special Naga Rice",
+        "price": "525",
+        "description": "Fried rice with beef, chicken, prawn and squid, fired up with Naga chili and topped with a poached egg.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 2
+      },
+      {
+        "name": "Tom Yum Fried Rice",
+        "price": "485",
+        "description": "Zesty, aromatic Thai-inspired tom yum rice.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Hong Kong Chicken Rice Bowl",
+        "price": "595",
+        "description": "Egg fried rice, Hong Kong Chicken, Bangkok Style Vegetable.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Seafood Rice Bowl",
+        "price": "580",
+        "description": "Tom Yum Fried Rice, Yōkoso Special Chili Fish, Prawn Tempura.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Teriyaki Chicken Rice Bowl",
+        "price": "635",
+        "description": "Egg fried rice, Teriyaki Chicken, Spicy Tofu Curry.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Fried Rice",
+        "price": "Egg 320 · Chicken 365 · Beef 485 · Seafood 485",
+        "description": "",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Steamed Rice",
+        "price": "150",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "bento",
+    "title": "Bento",
+    "kana": "弁当",
+    "eyebrow": "COMPLETE MEALS",
+    "number": "10",
+    "tone": true,
+    "dishes": [],
+    "sets": [
+      {
+        "name": "Kaiseki Bento",
+        "price": "৳975",
+        "detail": "COMPLETE MEAL",
+        "contents": "Fried Rice · Firecracker Chicken · Vegetable Spicy Tofu Curry · Cheesy Chicken Dumpling (2 pcs) · Tamago Nigiri (2 pcs)",
+        "pick": false,
+        "sharing": false
+      },
+      {
+        "name": "Shogun’s Secret Bento",
+        "price": "৳1,050",
+        "detail": "COMPLETE MEAL",
+        "contents": "Fried Rice · Chicken Cashew Nut with XO Sauce · Chicken Nanban (3 pcs) · Seafood Basket",
+        "pick": false,
+        "sharing": false
+      }
+    ]
+  },
+  {
+    "id": "chicken",
+    "title": "Chicken",
+    "kana": "鶏",
+    "eyebrow": "FROM THE WOK",
+    "number": "11",
+    "tone": false,
+    "dishes": [
+      {
+        "name": "Hong Kong Chicken",
+        "price": "695",
+        "description": "Deep-fried chicken legs coated in a special sweet chili sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Chicken Black Pepper",
+        "price": "495",
+        "description": "Sliced chicken with capsicum in rich dark soy, seasoned with black pepper.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Yōkoso Crispy Chicken",
+        "price": "480",
+        "description": "Crispy sautéed chicken in a special sweet and sour sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Chicken Hot Sauce",
+        "price": "545",
+        "description": "Chicken drenched in a fiery homemade hot sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 2
+      },
+      {
+        "name": "Chicken Cashew Nut with XO Sauce",
+        "price": "590",
+        "description": "Chicken, cashews, onion and garlic stir-fried with a special XO sauce.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Thai Basil Chicken",
+        "price": "525",
+        "description": "Chicken and basil leaf with ginger, chili, garlic and a special soy blend.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 1
+      },
+      {
+        "name": "Chicken Red Curry",
+        "price": "595",
+        "description": "Red curry chicken with coconut milk, lime and basil — a Thai classic.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Kung Pao Chicken",
+        "price": "530",
+        "description": "Pan-fried chicken with cashew nuts and a touch of Sichuan pepper.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Yōkoso Firecracker Chicken",
+        "price": "550",
+        "description": "Crispy fried chicken and mushroom, pan-fried in a spicy sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 1
+      },
+      {
+        "name": "Chicken Mapo Tofu",
+        "price": "495",
+        "description": "Soft tofu in a spicy, savoury gravy with ground chicken, garlic, capsicum, mushroom, onion and Sichuan peppercorns.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 1
+      },
+      {
+        "name": "Sichuan Spicy Chicken",
+        "price": "480",
+        "description": "Fried chicken tossed with Sichuan pepper and dry chili.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "beef",
+    "title": "Beef",
+    "kana": "牛",
+    "eyebrow": "FROM THE WOK",
+    "number": "12",
+    "tone": true,
+    "dishes": [
+      {
+        "name": "Yōkoso Crispy Beef",
+        "price": "780",
+        "description": "Crunchy sautéed beef in a special sweet and sour sauce.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Sliced Beef with XO Sauce",
+        "price": "795",
+        "description": "Sliced beef bathed in a special XO sauce — a Cantonese classic.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Beef Bulgogi",
+        "price": "780",
+        "description": "Gochujang-infused dry curry beef, pan-fried to perfection.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "fish",
+    "title": "Whole Fish",
+    "kana": "一尾",
+    "eyebrow": "TO SHARE",
+    "number": "13",
+    "tone": false,
+    "dishes": [
+      {
+        "name": "Steamed Sea Bass with Lemon Sauce",
+        "price": "1,980",
+        "description": "Whole steamed sea bass with the house special lemon sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Fried Sea Bass with Chili Sauce",
+        "price": "1,980",
+        "description": "Crispy whole sea bass with the house special sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "seafood",
+    "title": "Seafood",
+    "kana": "海鮮",
+    "eyebrow": "FROM THE SEA",
+    "number": "14",
+    "tone": true,
+    "dishes": [
+      {
+        "name": "Singaporean Chili Crab",
+        "price": "780",
+        "description": "Crispy deep-fried crab with a tangy red chili sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Naga Prawn",
+        "price": "525",
+        "description": "Deep-fried prawns infused with special Naga sauce, pan-fried for a mouth-numbing kick.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 3
+      },
+      {
+        "name": "Yōkoso Special Chili Fish",
+        "price": "510",
+        "description": "Basa fish with chili, deep-fried.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Asian Chili Prawn",
+        "price": "625",
+        "description": "Prawn sautéed with garlic, onion, capsicum and chili sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 1
+      },
+      {
+        "name": "Seafood Basket",
+        "price": "565",
+        "description": "Prawn, basa fish and squid, deep-fried and pan-fried with basil leaves.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": true,
+        "heat": 0
+      },
+      {
+        "name": "Thai Red Curry with Seafood",
+        "price": "590",
+        "description": "Prawn, squid and basa fish in a rich, aromatic red curry.",
+        "pick": true,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Stir-fried Seafood",
+        "price": "495",
+        "description": "Deep-fried basa fish and squid, pan-fried with octopus.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Korean Seafood Bounty",
+        "price": "580",
+        "description": "Fried crab, squid and basa fish in a Korean gochujang, gochugaru and garlic sauce.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 1
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "vegetable",
+    "title": "Vegetable",
+    "kana": "野菜",
+    "eyebrow": "GARDEN & TOFU",
+    "number": "15",
+    "tone": false,
+    "dishes": [
+      {
+        "name": "Crispy Tofu",
+        "price": "390",
+        "description": "Crispy tofu sautéed in a house special sweet and spicy sauce, topped with sesame.",
+        "pick": true,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Tofu Nanban",
+        "price": "410",
+        "description": "Crispy deep-fried tofu topped with Nanban sauce.",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Bangkok Style Vegetable",
+        "price": "430",
+        "description": "Tofu sautéed with vegetables, oyster sauce and fried garlic.",
+        "pick": false,
+        "vegetarian": false,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Stir-fried Morning Glory",
+        "price": "320",
+        "description": "Mushrooms and kang kong, sautéed with house sauces and seasonings.",
+        "pick": true,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "dessert",
+    "title": "Dessert",
+    "kana": "甘味",
+    "eyebrow": "SWEET ENDINGS",
+    "number": "16",
+    "tone": true,
+    "dishes": [
+      {
+        "name": "Crispy Chips with Ice Cream",
+        "price": "375",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Fried Ice Cream",
+        "price": "295",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Mango Sticky Rice with Coconut Ice Cream",
+        "price": "650",
+        "description": "",
+        "pick": true,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  },
+  {
+    "id": "beverages",
+    "title": "Beverages",
+    "kana": "飲み物",
+    "eyebrow": "MOCKTAILS, TEAS & SMOOTHIES",
+    "number": "17",
+    "tone": false,
+    "dishes": [
+      {
+        "name": "Thai Milk Tea",
+        "price": "350",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Pineapple Passion Martini",
+        "price": "350",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Viva Magenta",
+        "price": "335",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Strawberry Lime Smoothie",
+        "price": "320",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Peach Iced Tea",
+        "price": "280",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Orange Lime Relaxer",
+        "price": "350",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Coconut Mojito",
+        "price": "345",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Lemon Mint Smoothie",
+        "price": "295",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Virgin Mojito",
+        "price": "295",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Kiwi Margarita",
+        "price": "290",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Mineral Water",
+        "price": "MRP",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      },
+      {
+        "name": "Soft Drinks",
+        "price": "MRP",
+        "description": "",
+        "pick": false,
+        "vegetarian": true,
+        "sharing": false,
+        "heat": 0
+      }
+    ],
+    "sets": []
+  }
+]

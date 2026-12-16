@@ -1,0 +1,5 @@
+# For Git-connected deploys: Netlify runs the build and publishes dist/.
+# (Drag-and-drop deploys use dist/_headers and dist/_redirects directly.)
+[build]
+  command = "python3 make.py"
+  publish = "dist"
