@@ -1,5 +1,5 @@
 // Yōkoso — keeps the menu working on weak signal once it has been opened.
-const V = 'yokoso-v3';
+const V = 'yokoso-v4';
 const CORE = ['/', '/menu/', '/visit/', '/manifest.webmanifest', '/icons/icon-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => Promise.all(CORE.map(u => c.add(u).catch(() => null)))).then(() => self.skipWaiting()));

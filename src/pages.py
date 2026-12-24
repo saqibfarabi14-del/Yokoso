@@ -1,6 +1,5 @@
 import sys,os,html as H;sys.path.insert(0,'.');import shell as S
 D='../dist'
-FAV="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23EDE6D6'/%3E%3Crect x='18' y='10' width='28' height='4' fill='%237C1D2B'/%3E%3Ccircle cx='32' cy='38' r='15' fill='none' stroke='%237C1D2B' stroke-width='5'/%3E%3C/svg%3E"
 CSS=r''':root{--paper:#EDE6D6;--paper2:#E4DBC8;--wine:#7C1D2B;--ink:#171410;--ink50:rgba(23,20,16,.68);--hair:rgba(23,20,16,.15);--e:cubic-bezier(.16,1,.3,1);--gut:clamp(22px,6vw,64px)}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New",sans-serif;font-weight:300;font-size:15px;line-height:1.8;-webkit-font-smoothing:antialiased}
@@ -47,7 +46,7 @@ def page(path,title,desc,main,current='',script=''):
     nav=''.join(f'<a href="{u}"{" aria-current=\"page\"" if u==current else ""}>{t}</a>' for u,t in [('/menu/','MENU'),('/story/','STORY'),('/visit/','VISIT')])
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{title}</title><meta name="description" content="{H.escape(desc)}"><meta name="theme-color" content="#EDE6D6"><link rel="icon" href="{FAV}">
+<title>{title}</title><meta name="description" content="{H.escape(desc)}"><meta name="theme-color" content="#EDE6D6">
 {S.share_meta(title,desc,path) if path else '<meta name="robots" content="noindex">'}
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&family=Zen+Kaku+Gothic+New:wght@300;400&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>

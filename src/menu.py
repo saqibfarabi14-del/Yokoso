@@ -36,12 +36,11 @@ NAMES=json.dumps([s['title'] for s in menu],ensure_ascii=False)
 schema={"@context":"https://schema.org","@type":"Menu","name":"Yōkoso","hasMenuSection":[{"@type":"MenuSection","name":s['title'],
   "hasMenuItem":[dict({"@type":"MenuItem","name":d['name']},**({"description":d['description']} if d['description'] else {}),
    **({"offers":{"@type":"Offer","price":str(num(d['price'])),"priceCurrency":"BDT"}} if num(d['price']) else {})) for d in s['dishes']]} for s in menu]}
-FAV="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23EDE6D6'/%3E%3Crect x='18' y='10' width='28' height='4' fill='%237C1D2B'/%3E%3Ccircle cx='32' cy='38' r='15' fill='none' stroke='%237C1D2B' stroke-width='5'/%3E%3C/svg%3E"
 page=r'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>The Menu — Yōkoso, Sylhet</title>
 <meta name="description" content="The full Yōkoso card: sushi and sushi boats, dim sum, small plates, soup and noodles, rice and bento, the wok, sweets and drinks.">
-<meta name="theme-color" content="#EDE6D6"><link rel="icon" href="__FAV__">
+<meta name="theme-color" content="#EDE6D6">
 __SHARE__
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&family=Zen+Kaku+Gothic+New:wght@300;400&display=swap" rel="stylesheet">
 <script type="application/ld+json">__SCHEMA__</script>
@@ -291,7 +290,7 @@ setTimeout(arrive,60);
 })();
 </script></body></html>'''
 page=page.replace("'+CHK+'",CH)
-page=(page.replace('__SECTIONS__',''.join(secs)).replace('__NAMES__',NAMES).replace('__FAV__',FAV)
+page=(page.replace('__SECTIONS__',''.join(secs)).replace('__NAMES__',NAMES)
       .replace('__SCHEMA__',json.dumps(schema,ensure_ascii=False)))
 import sys;sys.path.insert(0,'.');import shell
 page=(page.replace('__FOOTER__',shell.FOOTER).replace('__FOOTER_CSS__',shell.FOOTER_CSS)

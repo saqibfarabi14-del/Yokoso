@@ -30,7 +30,7 @@ TRACK = '''document.addEventListener('click',function(e){var a=e.target.closest&
 import json
 def restaurant_ld():
     return json.dumps({"@context":"https://schema.org","@type":"Restaurant","name":"Yōkoso","url":SITE+"/",
-      "image":SITE+"/media/og.png","logo":SITE+"/icons/icon-512.png","telephone":PHONE_TEL,
+      "image":SITE+"/media/og-yokoso.png","logo":SITE+"/icons/icon-512.png","telephone":PHONE_TEL,
       "address":{"@type":"PostalAddress","streetAddress":"Al Madani Tower, 2nd floor, Mirboxtula, Ambarkhana","addressLocality":"Sylhet","addressRegion":"Sylhet","addressCountry":"BD"},
       "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:30","closes":"23:00"}],
       "servesCuisine":["Sushi","Japanese","Pan-Asian"],"priceRange":"৳150 – ৳3,695","hasMenu":SITE+"/menu/","acceptsReservations":True},ensure_ascii=False)
@@ -40,8 +40,8 @@ def share_meta(title,desc,path):
     return f'''<link rel="canonical" href="{u}">
 <meta property="og:type" content="restaurant"><meta property="og:site_name" content="Yōkoso"><meta property="og:url" content="{u}">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
-<meta property="og:image" content="{SITE}/media/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Yōkoso mark on washi paper">
-<meta name="twitter:card" content="summary_large_image"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/icon-192.png">'''
+<meta property="og:image" content="{SITE}/media/og-yokoso.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="YŌKOSO — Sushi, Pan-Asian, Sylhet">
+<meta name="twitter:card" content="summary_large_image"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">'''
 
 # ─────────────────────────────────────────────────────────────────────────────
 # The reservation sheet — one component for every page. Every Reserve link still
